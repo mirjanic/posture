@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Verification.Challenge",
+  "solution_module": "Posture",
+  "theorem_names": [
+    "Posture.Laguerre.exists_eq_add_const_of_le_cellVolumes",
+    "Posture.Laguerre.exists_isMaxOn_dual_of_smul_invariant",
+    "Posture.Laguerre.exists_eq_add_const_of_isMaxOn",
+    "Posture.Laguerre.smul_eq_of_isMaxOn",
+    "Posture.Balanced.tendsto_of_sizes",
+    "Posture.Balanced.tendsto_neg_log_sum_exp_div",
+    "Posture.Balanced.lintegral_mul_softCell_le",
+    "Posture.Balanced.eventually_lintegral_mul_softCell_le_exp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

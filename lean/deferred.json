@@ -1,0 +1,15 @@
+{
+  "description": "Declarations of the Posture library that are stated but not yet proved. `make lean` requires exactly these to depend on `sorryAx`, each with one `sorry` warning in its file, and every other declaration to use only the axioms permitted in comparator.json. Remove an entry when its proof lands; never add one to make a failing check pass.",
+  "deferred": [
+    {
+      "declaration": "Posture.exists_weightedLaplacian_isBigO_cellVolumes",
+      "file": "Posture/EqualVolume/HardVolumes.lean",
+      "paper": "not in the paper (hard volumes)"
+    },
+    {
+      "declaration": "Posture.exists_hasFDerivAt_cellVolumes",
+      "file": "Posture/EqualVolume/HardVolumes.lean",
+      "paper": "not in the paper (J = DM⁰(f))"
+    }
+  ]
+}

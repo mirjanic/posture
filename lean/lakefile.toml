@@ -1,0 +1,31 @@
+name = "posture"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Posture"]
+# Mathlib v4.35 is written for the module system; these files are not migrated yet.
+# This is Lake's documented opt-out from one warning per Mathlib import.
+allowNonModules = true
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+weak.linter.style.header = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Posture"
+
+[[lean_lib]]
+name = "Sanity"
+
+# Trusted statements for Comparator (`make certify`). Deliberately excluded from defaultTargets:
+# its `sorry` proofs are specification holes, filled by the Posture library.
+[[lean_lib]]
+name = "Verification"

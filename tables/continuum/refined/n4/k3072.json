@@ -1,0 +1,76 @@
+{
+  "n": 4,
+  "k": 3072,
+  "N": 18874370,
+  "M": 787969,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/continuum/extension/n4/k3072.csv",
+  "source_sha256": "f5ec325ffd8c19434d3642f9bf9c418dcb05b590780140f4374b5f7d3813313a",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 4,
+    "k": 3072,
+    "N": 18874370,
+    "M": 787969,
+    "residual": 6.498292593161301e-10,
+    "iterations": 3,
+    "evaluations": 4,
+    "seconds": 103.31552128300245,
+    "seconds_warm_start": 4.43924374999915,
+    "peak_gb": 4.839548,
+    "solver": "chamber_sparse_extension",
+    "seed_degree": 1536,
+    "seed_path": "tables/continuum/refined/n4/k1536.npz",
+    "seed_sha256": "5582cebc57910c7f20044417b832c38a605dac2a697f26086f3f6e9048244eda",
+    "warm_start": "saved coarse interpolation",
+    "requested_mass_tol": 1e-11,
+    "production_mass_floor": 1.8874368e-09,
+    "geometry_sha256": {
+      "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+      "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+    }
+  },
+  "initial_residual": 6.498292593161301e-10,
+  "residual": 6.498292593161301e-10,
+  "initial_rms": 1.0135297201907411e-10,
+  "rms": 1.0135297201907411e-10,
+  "normalized_change_sup": 0.0,
+  "k2_normalized_change_sup": 0.0,
+  "seconds": 44.804257470001176,
+  "peak_gb": 3.545468,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 3,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 6.498292593161301e-10,
+      "rms_before": 1.0135297201907411e-10,
+      "normalized_correction_sup": 3.0430834681588376e-16,
+      "k2_normalized_correction_sup": 2.871813861637309e-09,
+      "linear_relative_residual": 1.1568295843650502e-14,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 8.306197860379693e-10,
+          "rms": 1.0157748535762619e-10
+        },
+        {
+          "fraction": 0.5,
+          "residual": 7.148186550731047e-10,
+          "rms": 1.0135762229022976e-10
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

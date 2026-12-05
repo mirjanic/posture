@@ -1,0 +1,90 @@
+{
+  "n": 4,
+  "k": 1296,
+  "N": 3359234,
+  "M": 140617,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n4/k1296.csv",
+  "source_sha256": "acf9cf3197aac982b1d70584fae61b22ab932cc2f8d1c769648642efac4a1395",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 4,
+    "k": 1296,
+    "N": 3359234,
+    "M": 140617,
+    "residual": 2.370564110147657e-10,
+    "iterations": 2,
+    "evaluations": 3,
+    "warm_residual": 0.027746176433136403,
+    "warm_start": "1294+1295",
+    "seconds": 17.62468123435974,
+    "seconds_warm_start": 5.032885789871216,
+    "peak_gb": 0.686232,
+    "solver": "chamber"
+  },
+  "initial_residual": 4.934976618348216e-09,
+  "residual": 4.805080134148044e-09,
+  "initial_rms": 2.5834213055106958e-11,
+  "rms": 2.576196127780569e-11,
+  "normalized_change_sup": 3.1360373831387135e-14,
+  "k2_normalized_change_sup": 5.267338565317913e-08,
+  "seconds": 6.7586837130002095,
+  "peak_gb": 0.65508,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 3,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 4.934976618348216e-09,
+      "rms_before": 2.5834213055106958e-11,
+      "normalized_correction_sup": 6.274695901461047e-14,
+      "k2_normalized_correction_sup": 1.0539079631228398e-07,
+      "linear_relative_residual": 1.5656975602343185e-12,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 9.584854686749633e-09,
+          "rms": 3.208644369847438e-11
+        },
+        {
+          "fraction": 0.5,
+          "residual": 4.805080134148044e-09,
+          "rms": 2.576196127780569e-11
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    },
+    {
+      "iteration": 1,
+      "max_before": 4.805080134148044e-09,
+      "rms_before": 2.576196127780569e-11,
+      "normalized_correction_sup": 4.2182844079522356e-14,
+      "k2_normalized_correction_sup": 7.085097984147102e-08,
+      "linear_relative_residual": 6.446694492807567e-13,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.123159615065248e-08,
+          "rms": 3.535568193432528e-11
+        },
+        {
+          "fraction": 0.5,
+          "residual": 8.018338053482078e-09,
+          "rms": 2.9651163965227494e-11
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

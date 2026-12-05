@@ -1,0 +1,43 @@
+{
+  "n": 5,
+  "k": 330,
+  "M": 261072,
+  "N": 29948875,
+  "residual": 1.3675876915980076e-11,
+  "requested_mass_tol": 1e-11,
+  "effective_production_mass_tol": 2.1779999999999998e-11,
+  "iterations": 6,
+  "evaluations": 7,
+  "seconds": 167.92490921201534,
+  "seconds_setup": 18.40001581198885,
+  "peak_gb": 2.760636,
+  "solver": "unchanged_package_chamber",
+  "warm_start": "318+324",
+  "seed_inputs": [
+    {
+      "k": 318,
+      "path": "tables/continuum/quintic_high_k_20261025/k318.csv",
+      "sha256": "63c2acc19334c54225401f1bc7a16308443b7651f5f5f0c25e00008534ab9b11"
+    },
+    {
+      "k": 324,
+      "path": "tables/continuum/quintic_high_k_20261025/k324.csv",
+      "sha256": "08e32212bfedeaad6553ee48e0f9a621edd92e1a7dce7b0d8b853ac2971dec8b"
+    }
+  ],
+  "geometry_sha256": {
+    "tropf/core/cells.py": "ca666347b91c44219e3be30f2e0df074e466448f1de66499f3c42ee55437c14c",
+    "tropf/solver/chamber.py": "5f28b077eeb2c03d9d0842720c2803e600fd40e722b5cfd977d06689f2782a38"
+  },
+  "table_promotion": {
+    "source_checkpoint": "tables/continuum/quintic_high_k_20261025/k0330.npz",
+    "source_sha256": "82d746f25bc0168e44fe9439a4caa2d7d6da56d7787e9a5434ee2325861d0796",
+    "source_metadata": "tables/continuum/quintic_high_k_20261025/k330.json",
+    "source_metadata_sha256": "90163668b4ea1bf4f6c5e5086c295c602d863f7e78960dba6dfe12aa548483df",
+    "binary_sidecar": "tables/n5/k330.npz",
+    "removed_scalar_gauge": 0.0,
+    "validation": "every CSV integer and float equals the checkpoint in min gauge",
+    "solver_rerun": false,
+    "csv_sha256": "e0b5e148edb61dcd8beee68ebf77434af2732681fc9692c0902851733379e798"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "n": 5,
+  "k": 276,
+  "N": 17521630,
+  "M": 154078,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n5/k276.csv",
+  "source_sha256": "f4de417b1c16c669bee9231c9f36f49eac834d4c5fa4881d7bacaf4d5ef95be8",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 5,
+    "k": 276,
+    "N": 17521630,
+    "M": 154078,
+    "residual": 1.5107337198212813e-11,
+    "iterations": 4,
+    "evaluations": 5,
+    "warm_residual": 0.23184300050305637,
+    "warm_start": "274+275",
+    "seconds": 201.9402561187744,
+    "seconds_warm_start": 33.58950233459473,
+    "peak_gb": 1.752868,
+    "solver": "chamber"
+  },
+  "initial_residual": 1.5113459274846397e-11,
+  "residual": 1.4120662514100072e-11,
+  "initial_rms": 1.1839971189081976e-12,
+  "rms": 1.1842309786227747e-12,
+  "normalized_change_sup": 5.148860404058697e-17,
+  "k2_normalized_change_sup": 3.922195901395753e-12,
+  "seconds": 35.1733431620014,
+  "peak_gb": 1.735764,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 1.5113459274846397e-11,
+      "rms_before": 1.1839971189081976e-12,
+      "normalized_correction_sup": 2.9295395471043835e-17,
+      "k2_normalized_correction_sup": 2.231606045402235e-12,
+      "linear_relative_residual": 9.601036982121334e-14,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.5113459274846397e-11,
+          "rms": 1.1800799546913542e-12
+        },
+        {
+          "fraction": 0.5,
+          "residual": 1.4120662514100072e-11,
+          "rms": 1.1842309786227747e-12
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    }
+  ]
+}

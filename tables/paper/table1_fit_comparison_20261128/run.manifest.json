@@ -1,0 +1,38 @@
+{
+  "command": [
+    "python3",
+    "-I",
+    "scripts/paper/table1_fit_comparison.py",
+    "--fits",
+    "~/projects/cymyc/donaldson_experiments/reliability/2026-11-04/fit_window_ablation_20261105/all_window_fits.csv",
+    "--exponents-n4",
+    "tables/exponents_n4.csv",
+    "--out",
+    "tables/paper/table1_fit_comparison_20261128/summary.json"
+  ],
+  "shell": "python3 -I scripts/paper/table1_fit_comparison.py --fits ~/projects/cymyc/donaldson_experiments/reliability/2026-11-04/fit_window_ablation_20261105/all_window_fits.csv --exponents-n4 tables/exponents_n4.csv --out tables/paper/table1_fit_comparison_20261128/summary.json",
+  "cwd": ".",
+  "started": "2026-11-28T06:55:13+00:00",
+  "git": {
+    "revision": "4aba1f10fb1f1b60eebb3195d6e8d5928896a26d",
+    "branch": "master",
+    "dirty": true
+  },
+  "scripts": [
+    {
+      "sha256": "c166210bfd69ed77faeb06cb749493833893ac02f410169ac6d97fb45de37bde",
+      "path": "scripts/paper/table1_fit_comparison.py",
+      "committed": false
+    }
+  ],
+  "uv_lock_sha256": "cda3172f6dcb9d99910449918a0a622b9999b17ccf4197ded23eb8899176f449",
+  "memory_cap": {
+    "gigabytes": 2,
+    "tree_only": false
+  },
+  "recorder": "tooling/record.py",
+  "finished": "2026-11-28T06:55:20+00:00",
+  "seconds": 6.911,
+  "exit_status": 0,
+  "peak_rss_mb": 21.5
+}

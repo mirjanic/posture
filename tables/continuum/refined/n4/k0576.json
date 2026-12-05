@@ -1,0 +1,68 @@
+{
+  "n": 4,
+  "k": 576,
+  "N": 663554,
+  "M": 27937,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n4/k0576.csv",
+  "source_sha256": "20481a322812845021d9477d26ff8d3d075745e3b9b49be756238ca2169b4ccf",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 4,
+    "k": 576,
+    "N": 663554,
+    "M": 27937,
+    "residual": 3.707646936025255e-11,
+    "iterations": 3,
+    "evaluations": 4,
+    "warm_residual": 0.027379250667607512,
+    "warm_start": "574+575",
+    "seconds": 4.068292856216431,
+    "seconds_warm_start": 1.2443819046020508,
+    "peak_gb": 0.265764,
+    "solver": "chamber"
+  },
+  "initial_residual": 3.707646936025255e-11,
+  "residual": 3.707646936025255e-11,
+  "initial_rms": 3.6618114424094415e-12,
+  "rms": 3.6618114424094415e-12,
+  "normalized_change_sup": 0.0,
+  "k2_normalized_change_sup": 0.0,
+  "seconds": 0.7735752900007355,
+  "peak_gb": 0.2439,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 3.707646936025255e-11,
+      "rms_before": 3.6618114424094415e-12,
+      "normalized_correction_sup": 1.8760090635442895e-16,
+      "k2_normalized_correction_sup": 6.224147830664702e-11,
+      "linear_relative_residual": 6.77381304577853e-15,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 3.707646936025255e-11,
+          "rms": 3.654511736836887e-12
+        },
+        {
+          "fraction": 0.5,
+          "residual": 3.707646936025255e-11,
+          "rms": 3.6633962700475915e-12
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

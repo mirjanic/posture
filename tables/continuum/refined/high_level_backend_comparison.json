@@ -1,0 +1,60 @@
+{
+  "old_source": "~/.cache/posture/flat_facet_n4.pkl",
+  "new_source": "tables/n4",
+  "description": "Saved split and chamber solves, compared in a vertex gauge; not a certified error bound.",
+  "rows": [
+    {
+      "k": 192,
+      "old_residual": 2.2120406025015298e-12,
+      "new_residual": 1.833583062943109e-12,
+      "normalized_sup": 1.4802973661668753e-16,
+      "k2_normalized_sup": 5.4569682106375694e-12,
+      "point_differences": {
+        "sigma_midpoint": 3.410605131648481e-12,
+        "facet_barycentre": 5.4569682106375694e-12,
+        "edge_3_4": 4.092726157978177e-12
+      },
+      "new_source_sha256": "3ab544015f44354139635c551a0c1b8490d9775fe47a141a2ba42cc905595103"
+    },
+    {
+      "k": 384,
+      "old_residual": 9.434392299203056e-12,
+      "new_residual": 7.2749799941666934e-12,
+      "normalized_sup": 3.3306690738754696e-16,
+      "k2_normalized_sup": 4.9112713895738125e-11,
+      "point_differences": {
+        "sigma_midpoint": -1.0913936421275139e-11,
+        "facet_barycentre": -4.9112713895738125e-11,
+        "edge_3_4": -5.4569682106375694e-12
+      },
+      "new_source_sha256": "afb22149edeb5afdc770c9e563ee4a11ea30cd4f12d1cdb973959c6ba2309b28"
+    },
+    {
+      "k": 768,
+      "old_residual": 5.165152070149762e-11,
+      "new_residual": 3.68467132011455e-11,
+      "normalized_sup": 7.771561172376096e-16,
+      "k2_normalized_sup": 4.5838532969355583e-10,
+      "point_differences": {
+        "sigma_midpoint": -9.822542779147625e-11,
+        "facet_barycentre": -4.5838532969355583e-10,
+        "edge_3_4": -8.731149137020111e-11
+      },
+      "new_source_sha256": "661ff55cf92db9da7c7172e5324d0777ec1165b198f1f901142d72ffac0f30f9"
+    },
+    {
+      "k": 1536,
+      "old_residual": 1.942501983263211e-10,
+      "new_residual": 2.7801285566817164e-10,
+      "normalized_sup": 3.7007434154171886e-16,
+      "k2_normalized_sup": 8.731149137020111e-10,
+      "point_differences": {
+        "sigma_midpoint": -3.92901711165905e-10,
+        "facet_barycentre": -8.731149137020111e-10,
+        "edge_3_4": -3.92901711165905e-10
+      },
+      "new_source_sha256": "b18bd1e8ebd9493a1a224a266fd883c7b46442e563d275b5f61cd1de0ee0189e"
+    }
+  ],
+  "old_source_sha256": "c1def16582b138c7bb678cf8a1b154f2899321237fa0f2e9e079d6217a4a82cd"
+}

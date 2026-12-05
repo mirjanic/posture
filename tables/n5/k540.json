@@ -1,0 +1,158 @@
+{
+  "n": 5,
+  "k": 540,
+  "M": 1124146,
+  "N": 131222250,
+  "residual": 5.47811071891169e-11,
+  "requested_mass_tol": 1e-11,
+  "effective_production_mass_tol": 5.832e-11,
+  "iterations": 9,
+  "evaluations": 12,
+  "seconds": 1375.1292379650004,
+  "seconds_setup": 57.13453187200139,
+  "peak_gb": 11.443632,
+  "peak_rss_bytes": 11718279168,
+  "supervised_job_path": "tables/continuum/quintic_high_k_20261025/parallel_20261026/k540.json",
+  "solver": "chamber_geometry_residual_controlled_CG_only",
+  "globalization_history": [
+    {
+      "iteration": 0,
+      "mu": 1.0,
+      "cg_iterations": 6,
+      "max_before": 1.0,
+      "rms_before": 0.005732402691638122,
+      "max_after": 8.96144829194804,
+      "rms_after": 0.015611912099674202,
+      "accepted": false
+    },
+    {
+      "iteration": 0,
+      "mu": 10.0,
+      "cg_iterations": 3,
+      "max_before": 1.0,
+      "rms_before": 0.005732402691638122,
+      "max_after": 1.0,
+      "rms_after": 0.005258111468884807,
+      "accepted": true
+    },
+    {
+      "iteration": 1,
+      "mu": 3.3333333333333335,
+      "cg_iterations": 4,
+      "max_before": 1.0,
+      "rms_before": 0.005258111468884807,
+      "max_after": 1.4174346345675108,
+      "rms_after": 0.0038020084607808765,
+      "accepted": false
+    },
+    {
+      "iteration": 1,
+      "mu": 33.333333333333336,
+      "cg_iterations": 2,
+      "max_before": 1.0,
+      "rms_before": 0.005258111468884807,
+      "max_after": 1.0,
+      "rms_after": 0.005098962800743077,
+      "accepted": true
+    },
+    {
+      "iteration": 2,
+      "mu": 11.111111111111112,
+      "cg_iterations": 3,
+      "max_before": 1.0,
+      "rms_before": 0.005098962800743077,
+      "max_after": 1.0,
+      "rms_after": 0.004578878825168634,
+      "accepted": true
+    },
+    {
+      "iteration": 3,
+      "mu": 3.703703703703704,
+      "cg_iterations": 4,
+      "max_before": 1.0,
+      "rms_before": 0.004578878825168634,
+      "max_after": 0.6318770966705298,
+      "rms_after": 0.0032923534070256324,
+      "accepted": true
+    },
+    {
+      "iteration": 4,
+      "mu": 1.234567901234568,
+      "cg_iterations": 5,
+      "max_before": 0.6318770966705298,
+      "rms_before": 0.0032923534070256324,
+      "max_after": 0.2844149407660532,
+      "rms_after": 0.0018280500797428559,
+      "accepted": true
+    },
+    {
+      "iteration": 5,
+      "mu": 0.41152263374485604,
+      "cg_iterations": 8,
+      "max_before": 0.2844149407660532,
+      "rms_before": 0.0018280500797428559,
+      "max_after": 0.07650843057006143,
+      "rms_after": 0.0007985650154008425,
+      "accepted": true
+    },
+    {
+      "iteration": 6,
+      "mu": 0.0,
+      "cg_iterations": 278,
+      "max_before": 0.07650843057006143,
+      "rms_before": 0.0007985650154008425,
+      "max_after": 0.0021043188301223736,
+      "rms_after": 6.270591611998275e-06,
+      "accepted": true
+    },
+    {
+      "iteration": 7,
+      "mu": 0.0,
+      "cg_iterations": 917,
+      "max_before": 0.0021043188301223736,
+      "rms_before": 6.270591611998275e-06,
+      "max_after": 1.23732521891593e-06,
+      "rms_after": 2.5212432229034223e-09,
+      "accepted": true
+    },
+    {
+      "iteration": 8,
+      "mu": 0.0,
+      "cg_iterations": 1233,
+      "max_before": 1.23732521891593e-06,
+      "rms_before": 2.5212432229034223e-09,
+      "max_after": 5.47811071891169e-11,
+      "rms_after": 4.461043746169984e-12,
+      "accepted": true
+    }
+  ],
+  "warm_start": "534+539",
+  "seed_inputs": [
+    {
+      "k": 534,
+      "path": "tables/continuum/quintic_high_k_20261025/k0534.npz",
+      "sha256": "311d7500de74b33a2f408c58a9589397fc44efca2d23045305e1a3296dc596b0"
+    },
+    {
+      "k": 539,
+      "path": "tables/continuum/quintic_high_k_20261025/k0539.npz",
+      "sha256": "9cfc7908636dc8081a88c7d6490d3e3cc02f3b837516d293ebf3738c68da7bbd"
+    }
+  ],
+  "geometry_sha256": {
+    "tropf/core/cells.py": "ca666347b91c44219e3be30f2e0df074e466448f1de66499f3c42ee55437c14c",
+    "tropf/solver/chamber.py": "5f28b077eeb2c03d9d0842720c2803e600fd40e722b5cfd977d06689f2782a38"
+  },
+  "runner_sha256": "7a021168876dae9d62b65d228044d41cfcaed9a0babf30c76e33c9c36057b66d",
+  "table_promotion": {
+    "source_checkpoint": "tables/continuum/quintic_high_k_20261025/k0540.npz",
+    "source_sha256": "69d738ccc46986b0c4f0a08395ae54c97ac86fc981f40b332d104bb28cf804b0",
+    "source_metadata": "tables/continuum/quintic_high_k_20261025/k540.json",
+    "source_metadata_sha256": "832c9ffd6f327ad6611a74e0bb88cea1b1343d5591e9ee12a7e5a3b73e9f9666",
+    "binary_sidecar": "tables/n5/k540.npz",
+    "removed_scalar_gauge": 0.0,
+    "validation": "every CSV integer and float equals the checkpoint in min gauge",
+    "solver_rerun": false,
+    "csv_sha256": "2f34ff5144de8684e02f105c36bbe43d2bbf01ed39a829cb88471db613360c1b"
+  }
+}

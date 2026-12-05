@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+
+# Run logs
+logs/
+
+# Results written by the command line are regenerable; keep the curated tables only.
+# tables/.gitignore keeps per-level solutions, arrays and checkpoints out of git.
+tables/*.csv
+tables/*.parquet
+!tables/k3_exponents_highk.csv
+!tables/transport_n*.csv

@@ -1,0 +1,115 @@
+[project]
+name = "posture"
+version = "0.1.0"
+description = "Decay exponents of balanced metrics on Calabi-Yau hypersurfaces at the large complex structure limit, via equal-volume Laguerre cells"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Viktor Mirjanić" }]
+requires-python = ">=3.12"
+keywords = [
+    "Calabi-Yau",
+    "balanced metrics",
+    "large complex structure limit",
+    "Laguerre cells",
+    "optimal transport",
+    "tropical geometry",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Typing :: Typed",
+]
+dependencies = [
+    "beartype>=0.21",
+    "jaxtyping>=0.3.3",
+    "mpmath>=1.3",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "sympy>=1.14.0",
+]
+
+[project.optional-dependencies]
+jax = ["jax>=0.4.30"]
+tables = ["pandas>=2.2", "pyarrow>=15.0"]
+viz = ["matplotlib>=3.8"]
+
+[project.scripts]
+posture = "posture.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mirjanic/posture"
+Issues = "https://github.com/mirjanic/posture/issues"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["posture"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/posture", "/tests", "/README.md", "/LICENSE", "/CITATION.cff"]
+
+[dependency-groups]
+dev = ["pytest>=8", "pytest-cov>=6", "ruff>=0.12", "pyrefly>=0.20"]
+# Research scripts, not the package: numba for cubature kernels, gmpy2 to speed up mpmath.
+# A default group, so every `uv run` has them.
+research = ["numba>=0.68", "gmpy2>=2.3"]
+
+[tool.uv]
+default-groups = ["dev", "research"]
+
+[tool.pytest.ini_options]
+minversion = "8"
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-config", "--strict-markers"]
+xfail_strict = true
+filterwarnings = ["error"]
+markers = ["slow: long-running or high-precision runs"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["archive"]
+
+[tool.ruff.lint]
+select = [
+    "B", "C4", "D", "E", "EXE", "F", "FURB", "I", "ICN", "NPY", "PERF", "PGH", "PIE", "PT",
+    "RUF", "SIM", "UP", "W", "YTT",
+]
+ignore = [
+    "C408",  # dict(key=value) is kept for keyword-style option bundles
+    "D401",  # a docstring summary names the computed object, as a noun phrase
+    "D403",  # and may open with a symbol, as in "d = 3 faces"
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "numpy"
+
+[tool.ruff.lint.isort]
+known-first-party = ["posture"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D", "E501"]
+# tooling/tests use unittest, so the pytest-style rules do not apply.
+"tooling/**" = ["D", "PT"]
+# Research scripts are held to the correctness rules, not to the package's style rules.
+"scripts/**" = [
+    "B007", "B905", "C4", "D", "E501", "E741", "ICN001", "PERF", "PT", "RUF005", "RUF007",
+    "RUF015", "RUF046", "RUF059", "SIM", "UP031",
+]
+# These define a helper inside a loop and call it in the same iteration.
+"scripts/joint/j7_thermal_asymmetry.py" = ["B023"]
+"scripts/offdiagonal/analyze_backreaction.py" = ["B023"]
+"scripts/offdiagonal/offray_table.py" = ["B023"]
+
+[tool.pyrefly]
+project-includes = ["posture", "tests"]

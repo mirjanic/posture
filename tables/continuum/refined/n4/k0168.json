@@ -1,0 +1,69 @@
+{
+  "n": 4,
+  "k": 168,
+  "N": 56450,
+  "M": 2437,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n4/k0168.csv",
+  "source_sha256": "8ef3a1c0351e979476812219bfa761e1e7d5ff282ae8102384c0cb2723a89034",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 4,
+    "k": 168,
+    "N": 56450,
+    "M": 2437,
+    "residual": 1.6821320473147348e-12,
+    "iterations": 3,
+    "evaluations": 4,
+    "warm_residual": 0.23014646380644058,
+    "warm_start": "166+167",
+    "seconds": 0.48775792121887207,
+    "seconds_warm_start": 0.21876049041748047,
+    "peak_gb": 0.14572,
+    "solver": "chamber"
+  },
+  "initial_residual": 1.6821320473147348e-12,
+  "residual": 1.4120728715548252e-12,
+  "initial_rms": 3.304242678717185e-13,
+  "rms": 3.306630185547079e-13,
+  "normalized_change_sup": 4.229421046191072e-17,
+  "k2_normalized_change_sup": 1.1937117960769683e-12,
+  "seconds": 0.060574799001187785,
+  "peak_gb": 0.131364,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 1.6821320473147348e-12,
+      "rms_before": 3.304242678717185e-13,
+      "normalized_correction_sup": 2.935565961771632e-17,
+      "k2_normalized_correction_sup": 8.285341370504254e-13,
+      "linear_relative_residual": 6.922336960022812e-16,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.684235907749125e-12,
+          "rms": 3.1222072119223174e-13
+        },
+        {
+          "fraction": 0.5,
+          "residual": 1.4120728715548252e-12,
+          "rms": 3.306630185547079e-13
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    }
+  ]
+}

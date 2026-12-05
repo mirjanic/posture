@@ -1,0 +1,1 @@
+{"n": 4, "k": 554, "N": 613834, "M": 25854, "residual": 2.1674379685543215e-11, "iterations": 3, "evaluations": 4, "warm_residual": 0.027352243919468777, "warm_start": "552+553", "seconds": 4.825319766998291, "seconds_warm_start": 1.6566777229309082, "peak_gb": 0.209868, "solver": "chamber"}

@@ -1,0 +1,164 @@
+{
+  "n": 5,
+  "k": 576,
+  "M": 1361953,
+  "N": 159254880,
+  "residual": 1.2649950002037777e-10,
+  "requested_mass_tol": 1e-11,
+  "effective_production_mass_tol": 6.63552e-11,
+  "iterations": 5,
+  "evaluations": 7,
+  "seconds": 1184.0004934870085,
+  "seconds_setup": 261.426759303009,
+  "peak_gb": 6.421836,
+  "peak_rss_bytes": 6575960064,
+  "supervised_job_path": "tables/continuum/quintic_high_k_20261025/parallel_20261026/k576.json",
+  "solver": "chamber_geometry_residual_controlled_CG_only",
+  "globalization_history": [
+    {
+      "iteration": 0,
+      "mu": 1.0,
+      "cg_iterations": 5,
+      "max_before": 0.16451546468566117,
+      "rms_before": 0.001963176760289384,
+      "max_after": 0.07639313274682927,
+      "rms_after": 0.0009684098832508103,
+      "accepted": true
+    },
+    {
+      "iteration": 1,
+      "mu": 0.0,
+      "cg_iterations": 94,
+      "max_before": 0.07639313274682927,
+      "rms_before": 0.0009684098832508103,
+      "max_after": 0.0005735568363151692,
+      "rms_after": 1.9113345854689185e-06,
+      "accepted": true
+    },
+    {
+      "iteration": 2,
+      "mu": 0.0,
+      "cg_iterations": 1099,
+      "max_before": 0.0005735568363151692,
+      "rms_before": 1.9113345854689185e-06,
+      "max_after": 3.329715648544371e-08,
+      "rms_after": 7.635229887458526e-11,
+      "accepted": true
+    },
+    {
+      "iteration": 3,
+      "mu": 0.0,
+      "cg_iterations": 1443,
+      "max_before": 3.329715648544371e-08,
+      "rms_before": 7.635229887458526e-11,
+      "max_after": 1.2649950002037777e-10,
+      "rms_after": 5.086520849719642e-12,
+      "accepted": true
+    },
+    {
+      "iteration": 4,
+      "mu": 0.0,
+      "cg_iterations": 1493,
+      "max_before": 1.2649950002037777e-10,
+      "rms_before": 5.086520849719642e-12,
+      "max_after": 1.2705425213152863e-10,
+      "rms_after": 5.066386735343158e-12,
+      "accepted": true
+    },
+    {
+      "iteration": 5,
+      "mu": 0.0,
+      "cg_iterations": 1391,
+      "max_before": 1.2705425213152863e-10,
+      "rms_before": 5.066386735343158e-12,
+      "max_after": 1.2322136188028304e-10,
+      "rms_after": 5.074613937494726e-12,
+      "accepted": false
+    }
+  ],
+  "warm_start": "552+564",
+  "predictor_metadata": {
+    "method": "stable_multilevel_log",
+    "baseline": {
+      "method": "stable",
+      "stencil_statistics": [
+        {
+          "source_k": 552,
+          "degree": 2,
+          "expanded_stencils": 8,
+          "maximum_neighbors": 48
+        },
+        {
+          "source_k": 552,
+          "degree": 4,
+          "expanded_stencils": 54936,
+          "maximum_neighbors": 296
+        },
+        {
+          "source_k": 564,
+          "degree": 2,
+          "expanded_stencils": 1,
+          "maximum_neighbors": 48
+        },
+        {
+          "source_k": 564,
+          "degree": 4,
+          "expanded_stencils": 54931,
+          "maximum_neighbors": 296
+        }
+      ]
+    },
+    "model": "F_inf+(a log(k)+b)/k^2; separated nested levels; exact final balancing",
+    "nested_sources": [
+      {
+        "k": 141,
+        "path": "tables/n5/k141.csv",
+        "sha256": "f594c1beae5130691560e90b83d9feaadb2ebc05320bb609d7a77f8ff87a80a3"
+      },
+      {
+        "k": 282,
+        "path": "tables/n5/k282.csv",
+        "sha256": "a4deb3350204a0ffcab7276a24a393e7acfc3e3bb380dc80f89581328d7081fc"
+      },
+      {
+        "k": 564,
+        "path": "tables/continuum/quintic_high_k_20261025/k0564.npz",
+        "sha256": "a9307d9ea3bd5ae0ccb7d2643914ea6ae8b53a3fa286e7168aa6c8ee02096da2"
+      }
+    ],
+    "learned_log_coefficient_range": [
+      -0.5477943429494398,
+      0.0517177806583199
+    ],
+    "implementation_sha256": "8c3573794d71282449775e5e4cf3d9a67dfaf76bbf0c8388926d1f24b6e907cb"
+  },
+  "release_linear_workspace": true,
+  "seed_inputs": [
+    {
+      "k": 552,
+      "path": "tables/continuum/quintic_high_k_20261025/k0552.npz",
+      "sha256": "1e15a80a977b3d6a87482e610fb2a2ac6f4b352b9e263f3cb8fd6f31bcd28cc3"
+    },
+    {
+      "k": 564,
+      "path": "tables/continuum/quintic_high_k_20261025/k0564.npz",
+      "sha256": "a9307d9ea3bd5ae0ccb7d2643914ea6ae8b53a3fa286e7168aa6c8ee02096da2"
+    }
+  ],
+  "geometry_sha256": {
+    "tropf/core/cells.py": "8338e9c8f8a10d8e727f0ab144cb66ab420fe4e8113a9796cb74fd4fecc0bbf7",
+    "tropf/solver/chamber.py": "5f28b077eeb2c03d9d0842720c2803e600fd40e722b5cfd977d06689f2782a38"
+  },
+  "runner_sha256": "5547d2fe25fc7a7e34ecd3a8d12304e9d10967c1172326cd3fd6b8eecdeac959",
+  "table_promotion": {
+    "source_checkpoint": "tables/continuum/quintic_high_k_20261025/k0576.npz",
+    "source_sha256": "a6ccb111d3448174ebf7fa76eb7304e6a01be07f3d20d0e7bc88c21b9c248ef7",
+    "source_metadata": "tables/continuum/quintic_high_k_20261025/k576.json",
+    "source_metadata_sha256": "15408989396fbdcdbff676db66aaea9813a17c10b04b9c8eb32fcd70cc0abda3",
+    "binary_sidecar": "tables/n5/k576.npz",
+    "removed_scalar_gauge": 0.0,
+    "validation": "every CSV integer and float equals the checkpoint in min gauge",
+    "solver_rerun": false,
+    "csv_sha256": "24f257f65499633fe1e65a222f893c7b00edbd53af11292500df4a1fa5bb13d0"
+  }
+}

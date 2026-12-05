@@ -1,0 +1,69 @@
+{
+  "n": 5,
+  "k": 264,
+  "N": 15334220,
+  "M": 135169,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n5/k264.csv",
+  "source_sha256": "1cc77e794530dcbd8eeabcf95ba0ee188504a2300cd71afdd72e7be5e1594624",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 5,
+    "k": 264,
+    "N": 15334220,
+    "M": 135169,
+    "residual": 1.2095624028165186e-11,
+    "iterations": 4,
+    "evaluations": 5,
+    "warm_residual": 0.2391550994530034,
+    "warm_start": "262+263",
+    "seconds": 175.12509274482727,
+    "seconds_warm_start": 27.596803188323975,
+    "peak_gb": 1.537648,
+    "solver": "chamber"
+  },
+  "initial_residual": 1.2097897031338264e-11,
+  "residual": 1.1679989162230921e-11,
+  "initial_rms": 1.0879051945831835e-12,
+  "rms": 1.085234887930256e-12,
+  "normalized_change_sup": 5.3828995133340925e-17,
+  "k2_normalized_change_sup": 3.751665644813329e-12,
+  "seconds": 35.349589841000125,
+  "peak_gb": 1.537412,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 1.2097897031338264e-11,
+      "rms_before": 1.0879051945831835e-12,
+      "normalized_correction_sup": 5.5396396231812306e-17,
+      "k2_normalized_correction_sup": 3.8609072317723906e-12,
+      "linear_relative_residual": 9.297509269128046e-14,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.4481952645158097e-11,
+          "rms": 1.086269605689531e-12
+        },
+        {
+          "fraction": 0.5,
+          "residual": 1.1679989162230921e-11,
+          "rms": 1.085234887930256e-12
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    }
+  ]
+}

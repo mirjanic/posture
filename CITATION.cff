@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "posture: balanced metrics at the large complex structure limit"
+abstract: >-
+  Computes the decay exponents of balanced metrics on the Calabi-Yau hypersurfaces
+  prod_i z_i = tau P(z) as tau tends to zero, by solving the equal-volume Laguerre
+  problem on the essential skeleton.
+type: software
+authors:
+  - given-names: Viktor
+    family-names: Mirjanić
+license: MIT
+version: 0.1.0
+repository-code: "https://github.com/mirjanic/posture"
+keywords:
+  - Calabi-Yau
+  - balanced metrics
+  - large complex structure limit
+  - Laguerre cells
+  - optimal transport
+preferred-citation:
+  type: article
+  title: "Balanced metric potentials at the large complex structure limit"
+  authors:
+    - given-names: Per
+      family-names: Berglund
+    - given-names: Tristan
+      family-names: Hübsch
+    - given-names: Vishnu
+      family-names: Jejjala
+    - given-names: Viktor
+      family-names: Mirjanić
+    - given-names: Challenger
+      family-names: Mishra
+  year: 2026

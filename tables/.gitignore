@@ -1,0 +1,20 @@
+# Bulk numerical data stay out of git: they are regenerable and run to gigabytes.
+# Tracked: per-level metadata (k<N>.json), summaries, manifests, READMEs and small result
+# tables, so that results can be cited and a rerun can be compared against them.
+
+# Per-level equal-volume solutions, one file per level k.
+k[0-9].csv
+k[0-9][0-9].csv
+k[0-9][0-9][0-9].csv
+k[0-9][0-9][0-9][0-9].csv
+
+# Arrays, checkpoints and worker locks.
+*.npz
+*.npy
+ckpt/
+*.lock
+
+# Run status files of tooling/bin/record.sh; the manifest records the outcome.
+*.RUNNING
+*.DONE
+*.FAILED

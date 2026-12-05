@@ -1,0 +1,69 @@
+{
+  "n": 4,
+  "k": 1008,
+  "N": 2032130,
+  "M": 85177,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n4/k1008.csv",
+  "source_sha256": "4b637f7cc30f45a4e1abc44ffddbb134862d25fd9d5b9d3868d469d3f639d245",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 4,
+    "k": 1008,
+    "N": 2032130,
+    "M": 85177,
+    "residual": 1.0379088134370228e-10,
+    "iterations": 3,
+    "evaluations": 4,
+    "warm_residual": 0.027670322356796912,
+    "warm_start": "1006+1007",
+    "seconds": 14.141316890716553,
+    "seconds_warm_start": 3.6561810970306396,
+    "peak_gb": 0.489196,
+    "solver": "chamber"
+  },
+  "initial_residual": 1.0379088134370228e-10,
+  "residual": 1.0330053140085056e-10,
+  "initial_rms": 1.0841041229343478e-11,
+  "rms": 1.085808108806357e-11,
+  "normalized_change_sup": 2.2556912246352386e-16,
+  "k2_normalized_change_sup": 2.2919266484677792e-10,
+  "seconds": 2.804978607000521,
+  "peak_gb": 0.441228,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 1.0379088134370228e-10,
+      "rms_before": 1.0841041229343478e-11,
+      "normalized_correction_sup": 5.074663893074241e-16,
+      "k2_normalized_correction_sup": 5.156183293852585e-10,
+      "linear_relative_residual": 1.7912693903692873e-14,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.0392815350848481e-10,
+          "rms": 1.0907501846274551e-11
+        },
+        {
+          "fraction": 0.5,
+          "residual": 1.0330053140085056e-10,
+          "rms": 1.085808108806357e-11
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    }
+  ]
+}

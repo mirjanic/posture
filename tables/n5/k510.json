@@ -1,0 +1,57 @@
+{
+  "n": 5,
+  "k": 510,
+  "M": 948537,
+  "N": 110544625,
+  "residual": 2.942772046549604e-10,
+  "requested_mass_tol": 1e-11,
+  "effective_production_mass_tol": 5.202e-11,
+  "iterations": 1,
+  "evaluations": 3,
+  "seconds": 3440.4061069860004,
+  "seconds_setup": 0.3252014990002863,
+  "peak_gb": 4.265976,
+  "peak_rss_bytes": 4368359424,
+  "supervised_job_path": "tables/continuum/quintic_high_k_20261025/parallel_20261026/k510.json",
+  "solver": "chamber_geometry_residual_controlled_CG_only",
+  "globalization_history": [
+    {
+      "iteration": 0,
+      "mu": 0.0,
+      "cg_iterations": 1306,
+      "max_before": 2.986568326462691e-10,
+      "rms_before": 4.0056146424393206e-12,
+      "max_after": 2.942772046549604e-10,
+      "rms_after": 3.99064667365794e-12,
+      "accepted": true
+    },
+    {
+      "iteration": 1,
+      "mu": 0.0,
+      "cg_iterations": 1261,
+      "max_before": 2.942772046549604e-10,
+      "rms_before": 3.99064667365794e-12,
+      "max_after": 3.0833663712801166e-10,
+      "rms_after": 3.994251715194429e-12,
+      "accepted": false
+    }
+  ],
+  "warm_start": "checkpoint",
+  "seed_inputs": [],
+  "geometry_sha256": {
+    "tropf/core/cells.py": "ca666347b91c44219e3be30f2e0df074e466448f1de66499f3c42ee55437c14c",
+    "tropf/solver/chamber.py": "5f28b077eeb2c03d9d0842720c2803e600fd40e722b5cfd977d06689f2782a38"
+  },
+  "runner_sha256": "7a021168876dae9d62b65d228044d41cfcaed9a0babf30c76e33c9c36057b66d",
+  "table_promotion": {
+    "source_checkpoint": "tables/continuum/quintic_high_k_20261025/k0510.npz",
+    "source_sha256": "27b23ce789eec2082ba129135a4abd430cd4379a091c43720ebe6206a0150756",
+    "source_metadata": "tables/continuum/quintic_high_k_20261025/k510.json",
+    "source_metadata_sha256": "14fb17ef8f74b1609eb5c1d7cb316ab0d131aa4913e5674f41b1932d931f9af3",
+    "binary_sidecar": "tables/n5/k510.npz",
+    "removed_scalar_gauge": 0.0,
+    "validation": "every CSV integer and float equals the checkpoint in min gauge",
+    "solver_rerun": false,
+    "csv_sha256": "e5b20d429e8f5445274dc8359e06665268b3ccfe571b68cb8032e20234796396"
+  }
+}

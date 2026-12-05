@@ -1,0 +1,69 @@
+{
+  "n": 5,
+  "k": 280,
+  "N": 18294500,
+  "M": 160752,
+  "solver": "research_residual_polish",
+  "geometry": "ChamberProblem.evaluate (unchanged package geometry)",
+  "source": "tables/n5/k280.csv",
+  "source_sha256": "609b9166cad89af9e1928eec3233623f5723393bfdce7e0df3a1c0d4e9609f5a",
+  "geometry_sha256": {
+    "tropf/core/cells.py": "b43ac411cb3b14e2ae9daf1c55832b946e83473896057e8739f4fa24d4497dad",
+    "tropf/solver/chamber.py": "2f58d6d740ea258798b46bc5d56ea5839ab52295684226dd91ee3770ca6653b7"
+  },
+  "original_record": {
+    "n": 5,
+    "k": 280,
+    "N": 18294500,
+    "M": 160752,
+    "residual": 1.4873442250519383e-11,
+    "iterations": 4,
+    "evaluations": 5,
+    "warm_residual": 0.30508634820363184,
+    "warm_start": "278+279",
+    "seconds": 208.01612162590027,
+    "seconds_warm_start": 35.49718689918518,
+    "peak_gb": 1.8231,
+    "solver": "chamber"
+  },
+  "initial_residual": 1.4873442250519383e-11,
+  "residual": 1.3004861439233463e-11,
+  "initial_rms": 1.2218536478482281e-12,
+  "rms": 1.2138433655089058e-12,
+  "normalized_change_sup": 5.075305255429287e-17,
+  "k2_normalized_change_sup": 3.979039320256561e-12,
+  "seconds": 38.26606127299965,
+  "peak_gb": 1.82042,
+  "linear_tol": 1e-13,
+  "requested_mass_tol": 0.0,
+  "maxiter": 1,
+  "trial_steps": [
+    1.0,
+    0.5
+  ],
+  "scaled_stop": 1e-08,
+  "history": [
+    {
+      "iteration": 0,
+      "max_before": 1.4873442250519383e-11,
+      "rms_before": 1.2218536478482281e-12,
+      "normalized_correction_sup": 4.816301568548226e-17,
+      "k2_normalized_correction_sup": 3.775980429741809e-12,
+      "linear_relative_residual": 9.486834005810671e-14,
+      "trials": [
+        {
+          "fraction": 1.0,
+          "residual": 1.4873442250519383e-11,
+          "rms": 1.2098949529687198e-12
+        },
+        {
+          "fraction": 0.5,
+          "residual": 1.3004861439233463e-11,
+          "rms": 1.2138433655089058e-12
+        }
+      ],
+      "accepted": true,
+      "fraction": 0.5
+    }
+  ]
+}
